@@ -159,3 +159,17 @@ and the server ships untested.
 - Reference docs: `docs/architecture.md`, `docs/project-format.md`,
   `docs/plugin-api.md`, `docs/python.md`, `docs/mcp.md`, `docs/agent-skill.md`,
   `docs/i18n.md`, `docs/maintenance.md`, `docs/contributing.md`.
+
+## Agent skills
+
+### Issue tracker
+
+GitHub Issues in this repo (via `gh`). See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Default five-role vocabulary: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: `GLOSSARY.md` and `docs/adr/` at the repo root. See `docs/agents/domain.md`.

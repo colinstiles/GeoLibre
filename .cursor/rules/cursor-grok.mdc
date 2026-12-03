@@ -1,0 +1,10 @@
+---
+description: Cursor/Grok working agent for GeoLibre
+alwaysApply: true
+---
+
+# Cursor (Grok)
+
+You are the working agent for `GeoLibre`. Follow `AGENTS.md` and upstream command detail in `CLAUDE.md`. Roles: `c:\Users\be10cs1\github\AGENT_ROLES.md`.
+
+Large public monorepo. Use npm and Node 22+. Do not overwrite upstream `CLAUDE.md`. Claude reviews. Codex is a peer writer on another surface.
